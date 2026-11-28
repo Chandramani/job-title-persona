@@ -1,0 +1,46 @@
+title,department,level
+Chief Marketing Officer,marketing,c_level
+Vice President of Customer Experience,customer_success,vp
+Sr Director Product Marketing,marketing,director
+Lead Data Engineer,data,senior_ic
+Talent Partner,hr,ic
+Group Product Manager,product,manager
+Enterprise Sales Executive,sales,ic
+Renewals Manager,customer_success,manager
+Head of People Operations,hr,director
+Principal Security Architect,security,senior_ic
+Accounts Receivable Clerk,finance,ic
+Director of IT Infrastructure,it,director
+Field Marketing Manager,marketing,manager
+Legal Operations Manager,legal,manager
+VP Supply Chain,operations,vp
+Staff Product Designer,design,senior_ic
+Sales Operations Analyst,revenue_operations,ic
+Customer Onboarding Manager,customer_success,manager
+Co-Founder & CTO,engineering,c_level
+Channel Sales Manager,sales,manager
+Senior Manager FP&A,finance,manager
+Treasury Analyst,finance,ic
+Recruiting Coordinator,hr,ic
+Associate Attorney,legal,ic
+Vendor Management Lead,procurement,senior_ic
+Site Reliability Engineer,engineering,ic
+Analytics Engineer,data,ic
+Mobile Developer,engineering,ic
+Executive Vice President Sales,sales,vp
+Partner,executive,c_level
+Managing Partner,executive,c_level
+Growth Marketing Lead,marketing,senior_ic
+Technical Program Manager,engineering,ic
+Director of Engineering Operations,engineering,director
+Revenue Enablement Specialist,revenue_operations,ic
+Customer Support Team Lead,customer_success,manager
+Information Security Officer,security,ic
+Demand Generation Associate,marketing,entry
+Chief Operating Officer,operations,c_level
+Business Development Manager,sales,manager
+Scrum Master,engineering,ic
+Nurse Practitioner,unknown,ic
+Research Scientist,data,ic
+Category Manager,procurement,ic
+President and COO,executive,c_level

@@ -1,0 +1,146 @@
+title,department,level
+Chief Executive Officer,executive,c_level
+Founder & CEO,executive,c_level
+Co-Founder,executive,c_level
+Owner,executive,c_level
+President,executive,c_level
+Managing Director,executive,vp
+General Manager,executive,vp
+Chief of Staff,executive,director
+VP of Sales,sales,vp
+"SVP, Global Sales",sales,vp
+Chief Revenue Officer,sales,c_level
+Regional Sales Director,sales,director
+Head of Sales,sales,director
+Sales Manager,sales,manager
+Senior Account Executive,sales,senior_ic
+Account Executive,sales,ic
+Enterprise Account Manager,sales,ic
+Sales Development Representative,sales,ic
+BDR,sales,ic
+Sales Engineer,sales,ic
+Senior Solutions Consultant,sales,senior_ic
+Director of Business Development,sales,director
+Inside Sales Rep,sales,ic
+Partnerships Manager,sales,manager
+Key Account Director,sales,director
+VP Revenue Operations,revenue_operations,vp
+"Director, Sales Operations",revenue_operations,director
+Sales Enablement Manager,revenue_operations,manager
+Revenue Operations Analyst,revenue_operations,ic
+Head of Revenue Enablement,revenue_operations,director
+Marketing Operations Specialist,revenue_operations,ic
+Deal Desk Manager,revenue_operations,manager
+CRM Administrator,revenue_operations,ic
+CMO,marketing,c_level
+VP Marketing,marketing,vp
+Director of Demand Generation,marketing,director
+Senior Product Marketing Manager,marketing,senior_ic
+Content Marketing Manager,marketing,manager
+Social Media Coordinator,marketing,ic
+Brand Manager,marketing,manager
+Head of Growth,marketing,director
+Marketing Intern,marketing,entry
+Communications Director,marketing,director
+SEO Specialist,marketing,ic
+Events Manager,marketing,manager
+Chief Customer Officer,customer_success,c_level
+VP of Customer Success,customer_success,vp
+Customer Success Manager,customer_success,ic
+Senior CSM,customer_success,senior_ic
+Director of Customer Support,customer_success,director
+Customer Support Specialist,customer_success,ic
+Implementation Consultant,customer_success,ic
+Technical Account Manager,customer_success,ic
+Support Team Lead,customer_success,manager
+Head of Professional Services,customer_success,director
+Onboarding Specialist,customer_success,ic
+CTO,engineering,c_level
+CTO & Co-Founder,engineering,c_level
+VP of Engineering,engineering,vp
+Director of Engineering,engineering,director
+Engineering Manager,engineering,manager
+Staff Software Engineer,engineering,senior_ic
+Sr. Software Engineer,engineering,senior_ic
+Software Engineer,engineering,ic
+Junior Developer,engineering,entry
+Principal Engineer,engineering,senior_ic
+DevOps Engineer,engineering,ic
+QA Engineer,engineering,ic
+Solutions Architect,engineering,senior_ic
+Frontend Developer,engineering,ic
+Tech Lead,engineering,senior_ic
+Software Engineering Intern,engineering,entry
+Chief Product Officer,product,c_level
+VP Product,product,vp
+Director of Product Management,product,director
+Senior Product Manager,product,senior_ic
+Product Manager,product,ic
+Product Owner,product,ic
+Associate Product Manager,product,ic
+Head of Design,design,director
+Senior UX Designer,design,senior_ic
+Product Designer,design,ic
+Creative Director,design,director
+Graphic Designer,design,ic
+UX Researcher,design,ic
+Chief Data Officer,data,c_level
+Director of Analytics,data,director
+Senior Data Scientist,data,senior_ic
+Data Analyst,data,ic
+Machine Learning Engineer,data,ic
+Business Intelligence Manager,data,manager
+Data Engineer,data,ic
+CIO,it,c_level
+IT Director,it,director
+IT Manager,it,manager
+Systems Administrator,it,ic
+Help Desk Technician,it,ic
+Network Engineer,it,ic
+CISO,security,c_level
+Director of Information Security,security,director
+Security Analyst,security,ic
+Senior Security Engineer,security,senior_ic
+Head of Risk,security,director
+CFO,finance,c_level
+VP Finance,finance,vp
+Financial Controller,finance,director
+Finance Manager,finance,manager
+Senior Accountant,finance,senior_ic
+Accounts Payable Specialist,finance,ic
+FP&A Analyst,finance,ic
+Payroll Coordinator,finance,ic
+Internal Auditor,finance,ic
+Chief People Officer,hr,c_level
+VP of People,hr,vp
+HR Director,hr,director
+HR Business Partner,hr,ic
+Senior Technical Recruiter,hr,senior_ic
+Talent Acquisition Manager,hr,manager
+Engineering Recruiter,hr,ic
+HR Generalist,hr,ic
+Learning and Development Manager,hr,manager
+General Counsel,legal,director
+Associate General Counsel,legal,director
+Corporate Counsel,legal,ic
+Paralegal,legal,ic
+Compliance Manager,legal,manager
+Chief Legal Officer,legal,c_level
+Director of Procurement,procurement,director
+Procurement Specialist,procurement,ic
+Purchasing Manager,procurement,manager
+Strategic Sourcing Manager,procurement,manager
+Senior Buyer,procurement,senior_ic
+COO,operations,c_level
+VP of Operations,operations,vp
+Operations Manager,operations,manager
+Supply Chain Analyst,operations,ic
+Office Manager,operations,ic
+Executive Assistant,operations,ic
+Project Manager,operations,ic
+Logistics Coordinator,operations,ic
+Assistant to the VP of Sales,sales,ic
+Administrative Assistant,operations,entry
+Director of Strategy,operations,director
+Warehouse Supervisor,operations,manager
+Facilities Manager,operations,manager

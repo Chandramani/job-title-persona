@@ -1,0 +1,21 @@
+{
+  "mode": "extend",
+  "abbreviations": {"gtm": "go to market", "tam": "technical account manager"},
+  "departments": [
+    {"id": "revenue", "name": "Revenue",
+     "inherits": ["sales", "marketing", "customer_success", "revenue_operations"],
+     "keywords": ["go to market", {"term": "partner success", "weight": 2.0}]},
+    {"id": "technology", "name": "Technology",
+     "inherits": ["engineering", "product", "design", "data", "it", "security"]},
+    {"id": "g_and_a", "name": "General and Administrative",
+     "inherits": ["finance", "hr", "legal", "procurement", "operations"]},
+    {"id": "executive", "name": "Leadership Team"}
+  ],
+  "levels": [
+    {"id": "leadership", "name": "Leadership", "inherits": ["c_level", "vp"]},
+    {"id": "management", "name": "Management", "inherits": ["director", "manager"],
+     "keywords": ["squad lead"]},
+    {"id": "staff", "name": "Staff", "inherits": ["senior_ic", "ic", "entry"]}
+  ],
+  "default_level": "staff"
+}
