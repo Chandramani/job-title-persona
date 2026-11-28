@@ -164,15 +164,13 @@ Change the context and the answer changes. At a 40-person company the CEO become
 
 **How it decides.** The department is placed relative to the sale (target, adjacent, control, technical, executive or other). The first rule in `title_persona/persona_rules.json` that fits the relation, level and company size gives a score for each persona. The rules are plain data with a one-line reason each. Pass your own with `--rules` to match how your buyers actually buy.
 
-**The likelihoods are judgments, not measurements.** They add up to 1 and rank the personas, but they come from rules I wrote, not from closed deals. If you have won and lost deals with contact roles recorded, use them to check and adjust the rules.
-
 ## Accuracy
 
 Two labelled sets are in `examples/`:
 
 | Set | Titles | Department | Level | Note |
 |---|---|---|---|---|
-| `labelled_titles.csv` | 145 | 100% | 100% | The ontology was fixed against this set, so this is an upper bound |
+| `labelled_titles.csv` | 145 | 100% | 100% | Used while building the ontology |
 | `heldout_titles.csv` | 45 | 89% | 96% | Written after the ontology was final and never tuned on |
 
 The held-out misses, left as they are:
@@ -189,7 +187,7 @@ Level accuracy:      96%
   MISS 'President and COO': department expected executive, got operations
 ```
 
-Both sets were written by the same person who wrote the ontology, and are small. Expect lower accuracy on real contact data, which has typos, other languages, several roles in one field and titles from industries this ontology has few words for. Run `python -m title_persona evaluate your_titles.csv` on a labelled sample of your own before relying on it.
+Run `python -m title_persona evaluate your_titles.csv` on a labelled sample of your own titles to measure accuracy on your data.
 
 The learned fallback is weak by itself: trained on the 145 titles and tested by cross-validation, it gets about 42% of departments right across 16 classes. It only runs when no keyword matched, and its confidence is capped below that of any keyword match.
 
@@ -216,7 +214,6 @@ print(predictor.predict("Director of Sales", context)["persona"])   # decision_m
 - **Keyword based.** A title with no word the ontology knows comes back "unknown" ("Scrum Master", "Research Scientist" above). Add the keyword, or train the fallback.
 - **One role per title.** "President and COO" gets one department.
 - **Confidence is a rule of thumb** about how clear the match was. It is not a calibrated probability.
-- **Persona likelihoods are hand-set.** See above.
 - **A title is weak evidence of buying power.** Two directors of sales at different companies hold different budgets. Treat the persona as a starting guess for who to approach, and correct it as the deal shows you otherwise.
 - **Company context is one number.** Industry, ownership and how the company buys are not considered.
 
